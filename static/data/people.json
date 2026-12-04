@@ -25,12 +25,6 @@
 
   "undergraduate_students": [
     {
-      "name": "Eliza Callahan",
-      "image": "./static/images/headshots/Eliza Callahan.png",
-      "bio": "Eliza is a fourth-year student at the University of Pittsburgh studying Computational Biology and French. She is also pursuing a learning sciences distinction and is passionate about technology as a means to improve learning and educational opportunities. Eliza is on the Pitt rowing team and spends much of her free time rowing on the Allegheny River.",
-      "linkedin": "https://www.linkedin.com/in/eliza-callahan-25a08035a/"
-    },
-    {
       "name": "Kendra Go",
       "image": "./static/images/headshots/Kendra Go.png",
       "bio": "Kendra is a second-year student at the University of Pittsburgh studying Information Science and Digital Narrative & Interactive Design, along with a certificate in Digital Media. She is passionate about design and the ways in which technology can both improve and become more accessible. Outside of academics, she enjoys completing crosswords, baking, and discovering new media to watch and listen to.",
