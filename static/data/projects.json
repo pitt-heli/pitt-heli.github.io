@@ -1,8 +1,15 @@
 [
   {
+    "id": "anywhereq",
+    "title": "anywhereQ (PI)",
+    "description": "AnywhereQ is a community-building effort funded by the Spencer Foundation that brings together learning scientists, quantum information scientists, K–12 educators, educational leaders, industry partners, and curriculum and standards developers to build a shared research agenda for K–12 quantum science and technology education. Co-chairs: Marcelo Worsley & Christian Schunn.",
+    "link": "",
+    "modifierClass": ""
+  },
+  {
     "id": "q-jam",
     "title": "Q-JAM (PI)",
-    "description": "Quantum mechanics is beginning to fundamentally change how information is processed, secured, and transmitted, yet most students never encounter these ideas in school. Q-JAM is a summer camp where students explore concepts like superposition, entanglement, and measurement, and their applications in computing, communication, and sensing, by redesigning familiar board games with a quantum twist. Working in teams, students brainstorm, prototype, and playtest their designs, consult with quantum experts, and present their games at a public showcase. Q-JAM invites students to sit with questions that even physicists haven't resolved, finding that uncertainty is not a barrier to understanding, but an invitation to wonder. Collaborators: Junyu Liu & Christian Schunn.",
+    "description": "Q-JAM is a summer camp where students explore concepts like superposition, entanglement, and measurement, and their applications in computing, communication, and sensing, by redesigning familiar board games with a quantum twist. Working in teams, students brainstorm, prototype, and playtest their designs, consult with quantum experts, and present their games at a public showcase. Q-JAM invites students to sit with questions that even physicists haven't resolved, finding that uncertainty is not a barrier to understanding, but an invitation to wonder. Collaborators: Junyu Liu & Christian Schunn.",
     "link": "https://qjamcamp.wixsite.com/q-jam",
     "modifierClass": ""
   },
@@ -16,7 +23,7 @@
   {
     "id": "q-hubs",
     "title": "Q-HUBS (PI)",
-    "description": "Q-HUBS is a regional model currently in development (pending funding) that aims to create lasting pathways into quantum literacy for students and educators across Pennsylvania. Building on the work of Q-JAM, it envisions a full pipeline of experiences, from summer camps and after-school clubs to teacher professional development, organized around a network of district hubs that enable regional collaboration and shared resources. The goal is to position students and educators not just to use future quantum technologies, but to understand, question, and shape them as they emerge. Collaborators: Sharin Jacob, Quinn Burke, Aileen Owens, Junyu Liu, & Christian Schunn.",
+    "description": "Q-HUBS is a regional model currently in development (pending funding) that aims to create lasting pathways into quantum literacy for students and educators across Pennsylvania. Building on the work of Q-JAM, it envisions a full pipeline of experiences, from summer camps and after-school clubs to teacher professional development, organized around a network of district hubs that enable regional collaboration and shared resources. The goal is to position students and educators not just to use future quantum technologies, but to understand, question, and shape them as they emerge. Collaborators: Sharin Jacob, Quinn Burke, Aileen Owens, & Christian Schunn.",
     "link": "#",
     "modifierClass": ""
   },
