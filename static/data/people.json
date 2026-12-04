@@ -1,8 +1,8 @@
 {
   "principal_investigator": [
     {
-      "name":"Raquel Coelho",
-      "image":"static/images/headshots/Raquel Coelho.png",
+      "name": "Raquel Coelho",
+      "image": "./static/images/headshots/Raquel Coelho.png",
       "bio": "Raquel Coelho is an Assistant Professor of Emerging Technologies and Learning Sciences at Pitt's School of Computing and Information, with a joint appointment as Research Scientist at the Learning Research and Development Center (LRDC) and a secondary appointment at the School of Education. She holds a PhD in Learning Sciences and Technology Design from Stanford University, is a founding member of the Learning Sciences Brazil Affiliate of the International Society of the Learning Sciences, and serves as Director of the Network of Academic Programs in the Learning Sciences (NAPLeS). Outside of research, Raquel enjoys running, music, and being in the moment.",
       "linkedin": "https://www.linkedin.com/in/raquel-coelho/"
     }
@@ -39,7 +39,7 @@
   ],
 
   "alumni_students": [
-        {
+    {
       "name": "Eliza Callahan",
       "image": "./static/images/headshots/Eliza Callahan.png",
       "bio": "Eliza is a fourth-year student at the University of Pittsburgh studying Computational Biology and French. She is also pursuing a learning sciences distinction and is passionate about technology as a means to improve learning and educational opportunities. Eliza is on the Pitt rowing team and spends much of her free time rowing on the Allegheny River.",
@@ -61,31 +61,31 @@
       "name": "John Onubogu",
       "image": "./static/images/headshots/John Onubugu.png",
       "bio": "John is a sophomore at the University of Pittsburgh studying Computer Science and Data Science. In his free time, he loves to read books, particularly fantasy novels. John is also an avid chess player and a member of the Pitt Computer Science Club.",
-      "linkedin": "https://nam12.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.linkedin.com%2Fin%2Fjohn-onubogu%2F&data=05%7C02%7Cr.coelho%40pitt.edu%7C7208e6b041eb4ba2d3b208de85c35661%7C9ef9f489e0a04eeb87cc3a526112fd0d%7C1%7C0%7C639095271244885457%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=g9DVyR6iRQ4FPbBb609EiQURW0jp0kjyJ7yrEkYaxlU%3D&reserved=0"
+      "linkedin": "https://www.linkedin.com/in/john-onubogu/"
     },
     {
       "name": "Finn Fitzgerald",
-      "image": "static/images/headshots/Finn Fitzgeral.png",
-      "bio": "Finn is a sophomore at the University of Pittsburgh studying Physics and Quantum Computing and Computer Science with a secondary field of study in performing arts. He is passionate about AI security, quantum computing, and raising awareness of burgeoning technologies. Finn is the principal violist of the Pitt Symphonic Orchestra, and president of the Unifuristy club. ",
-      "linkedin": "https://nam12.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.linkedin.com%2Fin%2Ffinn-fitzgerald-621-&data=05%7C02%7Cr.coelho%40pitt.edu%7C944c017c82874410c9f008de9c177a97%7C9ef9f489e0a04eeb87cc3a526112fd0d%7C1%7C0%7C639119821811341680%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=T%2BZMnDgjgmvv5pRyXZXV%2F7N7F3%2FkdFmKfFzaWmt3GCo%3D&reserved=0"
+      "image": "./static/images/headshots/Finn Fitzgeral.png",
+      "bio": "Finn is a sophomore at the University of Pittsburgh studying Physics and Quantum Computing and Computer Science with a secondary field of study in performing arts. He is passionate about AI security, quantum computing, and raising awareness of burgeoning technologies. Finn is the principal violist of the Pitt Symphonic Orchestra, and president of the Unifuristy club.",
+      "linkedin": "https://www.linkedin.com/in/finn-fitzgerald-621-"
     },
     {
       "name": "Elese Zukina",
-      "image": "static/images/headshots/Elese Zukina.jpg",
+      "image": "./static/images/headshots/Elese Zukina.jpg",
       "bio": "Elese Zukina is a University of Pittsburgh sophomore majoring in Physics and Quantum Computing. Her interests span quantum information, artificial intelligence, and the technologies redefining what computing can be. She brings practical experience across full-stack development, systems programming, and applied ML, and currently serves as Information Systems Officer for the Filipino American Association of Pittsburgh alongside her role as a technical support specialist on campus.",
-      "linkedin": "https://www.linkedin.com/in/elesemariezukina?utm_source=share_via&utm_content=profile&utm_medium=member_android"
+      "linkedin": "https://www.linkedin.com/in/elesemariezukina"
     },
     {
       "name": "Yashavi Chantali",
       "image": "./static/images/headshots/Yash Chintala.png"
     },
     {
-        "name": "Erick Makita",
-        "image": "./static/images/headshots/Erick Makita.png"
+      "name": "Erick Makita",
+      "image": "./static/images/headshots/Erick Makita.png"
     },
     {
-        "name": "Cassandra Kelley",
-        "image": "./static/images/headshots/Cassandra Kelley.png"
+      "name": "Cassandra Kelley",
+      "image": "./static/images/headshots/Cassandra Kelley.png"
     },
     {
       "name": "Nishika Sundara",
@@ -108,7 +108,7 @@
     {
       "name": "Raja Krishnaswamy",
       "image": "./static/images/headshots/Raja.png",
-      "bio": "Raja (RJ) is a second-year PhD student at the University of Pittsburgh Department of Computer Science. He is passionate about using technology to improve outcomes education, as well as making quantum computing accessible to as many people as possible. RJ is an avid reader and spends much of his time reading fantasy, sci-fi, math books, and even history.",
+      "bio": "Raja (RJ) is a second-year PhD student at the University of Pittsburgh Department of Computer Science. He is passionate about using technology to improve outcomes in education, as well as making quantum computing accessible to as many people as possible. RJ is an avid reader and spends much of his time reading fantasy, sci-fi, math books, and even history.",
       "linkedin": "https://www.linkedin.com/in/raja-krishnaswamy-361a5a190/"
     }
   ]
