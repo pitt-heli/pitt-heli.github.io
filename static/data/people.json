@@ -10,12 +10,6 @@
 
   "phd_students": [
     {
-      "name": "Ye Deng",
-      "image": "./static/images/headshots/Ye Deng.png",
-      "bio": "Ye Eden Deng is a first-year PhD student in the Information Science program at the University of Pittsburgh. Her research interests lie at the intersection of learning sciences and human-AI interaction. She is particularly interested in how feedback, self-regulated learning, and intelligent tools shape learning experiences.",
-      "linkedin": "https://www.linkedin.com/in/ye-deng-332581269"
-    },
-    {
       "name": "Mayujie Zhuo",
       "image": "./static/images/headshots/MAYUJIE ZHUO.jpg",
       "bio": "Mayujie Zhuo is a first-year PhD student in the Information Science program at the University of Pittsburgh. Her research interests include quantum information science education, AI literacy, and STEM learning. Before joining Pitt, Mayujie was a high school computer science teacher in China. She is also a language enthusiast who enjoys traveling and photography.",
@@ -23,7 +17,20 @@
     }
   ],
 
+  "administrative_support": [
+    {
+      "name": "Cassandra Kelley",
+      "image": "./static/images/headshots/Cassandra Kelley.png"
+    }
+  ],
+
   "undergraduate_students": [
+    {
+      "name": "Eliza Callahan",
+      "image": "./static/images/headshots/Eliza Callahan.png",
+      "bio": "Eliza is a fourth-year student at the University of Pittsburgh studying Computational Biology and French. She is also pursuing a learning sciences distinction and is passionate about technology as a means to improve learning and educational opportunities. Eliza is on the Pitt rowing team and spends much of her free time rowing on the Allegheny River.",
+      "linkedin": "https://www.linkedin.com/in/eliza-callahan-25a08035a/"
+    },
     {
       "name": "Kendra Go",
       "image": "./static/images/headshots/Kendra Go.png",
@@ -84,10 +91,6 @@
         "image": "./static/images/headshots/Erick Makita.png"
     },
     {
-        "name": "Cassandra Kelley",
-        "image": "./static/images/headshots/Cassandra Kelley.png"
-    },
-    {
       "name": "Nishika Sundara",
       "image": "./static/images/headshots/Nishika Sundara.png",
       "bio": "Nishika is a first-year student at the University of Pittsburgh studying Psychology with a Business minor. She is also pursuing a certificate in Conceptual Foundations in Medicine as she is interested in how to improve human behavior in a clinical setting. Nishika is quite fascinated by music and is currently learning how to play the ukulele in her free time.",
@@ -110,6 +113,12 @@
       "image": "./static/images/headshots/Raja.png",
       "bio": "Raja (RJ) is a second-year PhD student at the University of Pittsburgh Department of Computer Science. He is passionate about using technology to improve outcomes education, as well as making quantum computing accessible to as many people as possible. RJ is an avid reader and spends much of his time reading fantasy, sci-fi, math books, and even history.",
       "linkedin": "https://www.linkedin.com/in/raja-krishnaswamy-361a5a190/"
+    },
+    {
+      "name": "Ye Deng",
+      "image": "./static/images/headshots/Ye Deng.png",
+      "bio": "Ye Eden Deng is a first-year PhD student in the Information Science program at the University of Pittsburgh. Her research interests lie at the intersection of learning sciences and human-AI interaction. She is particularly interested in how feedback, self-regulated learning, and intelligent tools shape learning experiences.",
+      "linkedin": "https://www.linkedin.com/in/ye-deng-332581269"
     }
   ]
 }
